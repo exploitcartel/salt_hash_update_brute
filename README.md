@@ -30,7 +30,7 @@
 
 </h3>
 
-**© Edison Plaku — EXPLOITCARTEL**
+**© EXPLOITCARTEL**
 
 <br>
 
@@ -135,7 +135,7 @@
 
 ```
 ╔══════════════════════════════════════════════════════════════════════╗
-║  🔐  CRACKING STATION  v2.0  ©Edison_Plaku                          ║
+║  🔐  CRACKING STATION  v2.0  ©exploitcartel                          ║
 ╠══════════════════════════════╦═══════════════════════════════════════╣
 ║  Hash input (one per line)   ║  #  │ Hash     │ Pass  │ Algo │ Type ║
 ║  ┌──────────────────────┐▲   ║  1  │ 5f4dcc.. │ pass  │ MD5  │ dict ║
@@ -235,7 +235,7 @@ python salt_hash_update_brute.py
 ██▄ █░█ █▀▀ █▄▄ █▄█ █ ░█░ █▄▄ █▀█ █▀▄ ░█░ ██▄ █▄▄
 ```
 
-**© Edison Plaku 2026 — EXPLOITCARTEL**
+**© exploitcartel 2026 — EXPLOITCARTEL**
 
 *Security Research & Education*
 

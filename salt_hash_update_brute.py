@@ -1,4 +1,4 @@
-# Cracking Station ©Edison_Plaku
+# Cracking Station ©exploitcartel
 # Single-file Python GUI hash cracker (educational / lab use)
 # Optimized: Multi-hash matching, Stop button & Live Try Log
 
@@ -41,7 +41,7 @@ def hash_word(word, algo):
 class CrackingStation(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("Cracking Station ©Edison_Plaku")
+        self.title("Cracking Station ©exploitcartel")
         self.geometry("1200x780")
         self.configure(bg="#0b1020")
         self.running = False
